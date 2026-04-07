@@ -1,0 +1,16 @@
+# Core LiveKit Agents SDK + plugins
+livekit-agents[google,elevenlabs,silero]>=0.12.0
+
+# Google Generative AI (for Gemini Live / direct API access)
+google-generativeai>=0.8.0
+
+# ElevenLabs (standalone, in case plugin needs direct access)
+elevenlabs>=1.9.0
+
+# LiveKit core
+livekit>=0.17.0
+
+# Utilities
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+aiofiles>=23.0.0
